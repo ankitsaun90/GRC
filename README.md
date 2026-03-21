@@ -181,16 +181,16 @@ Also you can generate reports and charts about TCP ports, IT components, data cl
 
 You can evaluate risks using CVSS (Common Vulnerability Score System) calculator integrated in the risk module.
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/21335b85-f667-45c4-9d60-c39e65bbee7e">
+<img width="1369" height="829" alt="image" src="https://github.com/user-attachments/assets/8c18eabb-b123-47c8-acb7-3effd49ba363" />
 
 The inherent risk is automatically calculated based on the impact and probablity levels assigned to each risk factor.
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/8a4893a7-2adc-4088-bde5-08c57e4a31d0">
+<img width="1837" height="481" alt="image" src="https://github.com/user-attachments/assets/dcb31bed-03f8-4085-a7be-ed46d5160b80" />
 
 Residual risk is also automatically calculated based on the design and effectivenes evaluation of the controls assigned to mitigate risk factors.
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/d05a19f6-7998-4794-8582-e458a64bc763">
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/cae1f939-2969-46ad-8d5e-c217113ff3d3">
+<img width="1851" height="760" alt="image" src="https://github.com/user-attachments/assets/16ea73b3-77fe-4e25-8d1c-1eed32232f7e" />
+<img width="1647" height="781" alt="image" src="https://github.com/user-attachments/assets/64785e06-d8a9-4bf6-8b6c-2873c9efc579" />
 
 ### **Threat Scenario**
 
@@ -200,9 +200,11 @@ Identify and characterize threat sources of concern, including capability, inten
 
 ### **CVE Search**
 This feature integrates with www.cve-search.org to retrieve CVE data for risk assessment. This feature helps organizations identify, evaluate, and manage vulnerabilities affecting their assets.
-<img width="959" alt="image" src="https://github.com/user-attachments/assets/8595f3bc-d6e7-47c3-b11a-dfeb5360e662">
 
-<img width="959" alt="image" src="https://github.com/user-attachments/assets/b8e7c1aa-52f4-4845-83fa-84d09675b6cd">
+<img width="760" height="226" alt="image" src="https://github.com/user-attachments/assets/b2f8b821-ef29-444a-8a43-ec221d628186" />
+
+<img width="1036" height="307" alt="image" src="https://github.com/user-attachments/assets/fc9451f5-771c-4aef-ac1f-306d52754caa" />
+
 
 ## **Control**
 
@@ -215,11 +217,14 @@ Each control has a flow (draft, designed, implemented, approved), so the control
 
 The platform provides you with the 93 ISO 27001:2022 controls already loaded, security attributues, security concepts, categories, so you basically need to complete the statement aplicability to show an Information Security Management System implemented in your organization.
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/c78bc2e8-0ccb-4091-8deb-136f15a441c8">
+<img width="1588" height="856" alt="image" src="https://github.com/user-attachments/assets/f8c27d33-77f6-4ad1-b5d6-c1a232e88cc3" />
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/297c9e79-0f83-45b7-ab6c-6ef943e45110">
+<img width="1288" height="840" alt="image" src="https://github.com/user-attachments/assets/c38a6261-1bbc-4287-bb07-40c05cbfa24b" />
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/911eb6a7-1bf0-426c-a632-f056c7596e21">
+<img width="1783" height="786" alt="image" src="https://github.com/user-attachments/assets/a6d6875e-3e8d-48bb-a4e3-1c37c80ba0a9" />
+
+
+
 
 Statement of applicability are related to controls, so you can show evidence of compliance with each requirement of the ISO27001 standard. This also ensures that the selected controls are aligned with the identified risks.
 The status is calculated based on the controls that are related to each requirement, so you can link it with policies, procedures or evidences that demonstrate its implementation.
@@ -243,7 +248,7 @@ In this module you can register the controls associated to each compliance requi
 
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/64a113e4-976a-4b0f-8dd9-a1816d97d8de">
 
-<img width="959" alt="image" src="https://github.com/grcbit/grc4ciso/assets/60721087/47dc3712-03dc-4d15-aee8-0aa61769d6c8">
+<img width="1528" height="685" alt="image" src="https://github.com/user-attachments/assets/3b31846d-0100-47ab-8882-52728acd0569" />
 
 ## **Settings**
 
@@ -271,7 +276,7 @@ Since this project is built on the Odoo platform, you can leverage its native fu
 
 Tracking Changes: Every modification to a record is automatically logged, providing full visibility and a reliable audit trail of all changes.
 
-<img width="1032" height="497" alt="image" src="https://github.com/user-attachments/assets/907d448d-6921-4497-9928-0f618fde1684" />
+<img width="1032" height="497" alt="image" src="https://github.com/user-attachments/assets/889cf5f7-390d-4d28-ba4c-16a6e113897c" />
 
 Notifications and Collaboration: You can send notifications to other users to share updates, requirements, or any information that fosters collaboration.
 
@@ -279,7 +284,7 @@ Notifications and Collaboration: You can send notifications to other users to sh
 
 Activity Scheduling: Schedule activities such as risk assessments, set due dates, and assign owners to ensure accountability and timely execution.
 
-<img width="1672" height="590" alt="image" src="https://github.com/user-attachments/assets/e0110234-164b-48d9-9943-20fe98ce7d56" />
+<img width="1672" height="590" alt="image" src="https://github.com/user-attachments/assets/13a5fdb9-3777-4aea-ba86-c59c9160aa9d" />
 
 
 
@@ -307,15 +312,18 @@ Activity Scheduling: Schedule activities such as risk assessments, set due dates
 `git clone https://github.com/OWASP/www-project-it-grc`
    
 6. In /etc/odoo/odoo.conf add the addons-path www-project-it-grc
-<img width="959" alt="image" src="https://github.com/user-attachments/assets/68c4e767-721e-4b0c-952a-05eabb88c4c5">
+
+<img width="869" height="77" alt="image" src="https://github.com/user-attachments/assets/bff70ee6-7a27-48af-a9e2-eb50e4648203" />
 
 7. Restart your docker odoo instance `docker restart [INSTANCE_NAME]`
 
 8. With "developer mode" execute "Apps" --> "Update Apps List".
-<img width="759" alt="image" src="https://github.com/user-attachments/assets/98078aea-6f75-4582-8e9a-7112fa503413">
+
+<img width="423" height="56" alt="image" src="https://github.com/user-attachments/assets/20431f72-0deb-4832-9d91-ac949afd1a2e" />
 
 9. Install the grcbit_ modules in the following order: grcbit_base, grcbit_iso27001, grcbit_compliance, grcbit_threat_scenario, grcbit_pci4, grcbit_cvss, grcbit_vulnerability_management  
-<img width="959" alt="image" src="https://github.com/user-attachments/assets/2f37c99b-3cec-439f-b02a-4c9e0e0d2c00">
+
+<img width="1042" height="405" alt="image" src="https://github.com/user-attachments/assets/44253742-8597-4941-b55b-6f5db610ab2f" />
 
 10. It is recommended to configure a reverse proxy with SSL certificates and implement a firewall for secure installation.
 
