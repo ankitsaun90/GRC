@@ -36,7 +36,7 @@ Some attributes captured here include: asset name, data classification, asset ow
 
 Record your data assets in as much detail as possible. This information will allow us to accurately assess potential impacts on the organization and define the most appropriate risk management strategies for these assets.
 
-<img width="1770" height="615" alt="image" src="https://github.com/user-attachments/assets/62fda848-f5dc-460c-b210-6a8969327a0c" />
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/62fda848-f5dc-460c-b210-6a8969327a0c"/>
 
 #### **Field Descriptions and Guidelines**
 
