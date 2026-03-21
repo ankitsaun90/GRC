@@ -135,7 +135,7 @@ Vendors play a vital role in your organization’s operations, but they also int
 
 To safeguard your organization, it is crucial to identify suppliers with access to critical data or systems. This enables you to perform a comprehensive vendor or supplier risk assessment as part of your overall risk management process. Effective supplier risk management helps mitigate potential threats, ensures regulatory compliance, and strengthens your organization’s data protection posture.
 
-<img width="1347" height="327" alt="image" src="https://github.com/user-attachments/assets/a2b16344-8784-4e4b-a5ac-d1de43c9ba74" />
+<img width="1347" height="327" alt="image" src="https://github.com/user-attachments/assets/d72d533c-0984-4b5c-98df-858de84f5abd" />
 
 
 ### **Reports**
